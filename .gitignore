@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local extraction/check folders
+*_extracted/
+*_check/
+v40_1_audit_delivery_check/
+tmp/
+temp/
+
+# Python/cache if local scripts are used
+__pycache__/
+*.pyc
+
+# Do not accidentally commit local secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Large full recovery archives should normally be GitHub Release assets, not repo files
+releases/CoreLangAI2_RECOVERY_v50_3_POST_V40_1_AUDIT_DELIVERY_BUNDLE_PASS_2026-06-21.zip
